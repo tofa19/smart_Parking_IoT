@@ -1,5 +1,3 @@
-This is a solid IoT project. You've got entry/exit logic, ultrasonic occupancy detection, and OTA updates all baked in. To get this running on the **Blynk IoT** app (the current version), you need to mirror your code's logic in the Blynk Web Dashboard first.
-
 Here is the documentation to get your ESP32 talking to the app.
 
 ---
